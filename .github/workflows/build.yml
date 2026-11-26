@@ -1,5 +1,4 @@
-
-    name: Verify jar contents
+name: Verify jar contents
         run: |
           set -e
           JAR=$(ls build/libs/*.jar | grep -v -- '-sources' | head -n1)
